@@ -3,7 +3,7 @@
     <apiVersion>64.0</apiVersion>
     <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <assignments>
-        <description>Keeps the fault message so that a failed warning leaves a trace.</description>
+        <description>Keeps the fault message so that a failed warning leaves a trace .</description>
         <name>Log_Fault</name>
         <label>Log Fault</label>
         <locationX>0</locationX>
