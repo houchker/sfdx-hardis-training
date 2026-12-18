@@ -18,7 +18,7 @@ commandsPostDeploy:
     runOnlyOnceByOrg: true
     context: process-deployment-only
 commandsPreDeploy:
-  - id: 6ad70dd3-a580-4520-ab3a-5020cdb96cd8
+  - id: e48003a8-6152-46e4-8368-cdcd65119594
     label: Set Email Deliverability to All Email
     type: manual
     command: ""
