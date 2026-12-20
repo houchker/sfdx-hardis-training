@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: d9583c89-756a-4027-94f8-836e3f07d8a8
+    label: Load Hand Over  data
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HandOverItemsBase
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
