@@ -1,0 +1,16 @@
+{
+  "sfdxHardisLabel": "Hand Over Items Base",
+  "sfdxHardisDescription": "",
+  "objects": [
+    {
+      "query": "SELECT Id, Name FROM Handover_Item__c",
+      "operation": "Upsert",
+      "externalId": "External_Id__c",
+      "master": true,
+      "deleteOldData": false,
+      "useQueryAll": false,
+      "allOrNone": true,
+      "updateWithMockData": false
+    }
+  ]
+}
