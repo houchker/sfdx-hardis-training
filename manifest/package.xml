@@ -10,6 +10,8 @@
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>Account.isAchived__c</members>
+        <members>Contact.isAchived__c</members>
         <members>Installation__c.Account__c</members>
         <members>Installation__c.Crew_Size__c</members>
         <members>Installation__c.External_Id__c</members>
@@ -26,6 +28,8 @@
         <name>CustomField</name>
     </types>
     <types>
+        <members>Account</members>
+        <members>Contact</members>
         <members>Installation__c</members>
         <members>Panel_Batch__c</members>
         <name>CustomObject</name>
@@ -46,6 +50,14 @@
         <name>Flow</name>
     </types>
     <types>
+        <members>Account-Account %28Marketing%29 Layout</members>
+        <members>Account-Account %28Sales%29 Layout</members>
+        <members>Account-Account %28Support%29 Layout</members>
+        <members>Account-Account Layout</members>
+        <members>Contact-Contact %28Marketing%29 Layout</members>
+        <members>Contact-Contact %28Sales%29 Layout</members>
+        <members>Contact-Contact %28Support%29 Layout</members>
+        <members>Contact-Contact Layout</members>
         <members>Installation__c-Installation Layout</members>
         <members>Panel_Batch__c-Panel Batch Layout</members>
         <name>Layout</name>
