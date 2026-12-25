@@ -79,7 +79,7 @@ Either route runs the same thing.
 | [3.5](3-5-promote-to-uat-and-write-release-notes.md)      | Promote to UAT and write the release notes                   | 50 min |
 | [3.6](3-6-release-to-production-and-read-dora-metrics.md) | Release to production and read your DORA metrics             | 1 h    |
 | [3.7](3-7-hotfix-and-retrofit.md)                         | Production is broken: hotfix and retrofit                    | 25 min |
-| [3.8](3-8-monitor-your-production-org.md)                 | Monitor your production org                                  | 20 min |
+| [3.8](3-8-monitor-your-production-org.md)                 | Monitor your production org                                  | 15 min |
 | [3.9](3-9-generate-the-project-documentation.md)          | Generate the Salesforce project documentation                | 5 min  |
 | [3.10](3-10-promote-a-subset-with-promotion-branches.md)  | Promote a subset with promotion branches                     | 1 h 35 |
 | [3.11](3-11-capstone-run-a-weekly-release-cycle.md)       | Capstone: run a weekly release cycle                         | 55 min |
