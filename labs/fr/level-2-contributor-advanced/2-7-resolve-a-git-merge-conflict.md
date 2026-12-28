@@ -5,7 +5,7 @@ description: "Une collègue a mergé en premier sur le même flow et le même pe
 level: 2
 lab: 7
 lang: fr
-source_rev: "2d327a1d5720cb134602f264781953f283f52110"
+source_rev: "7a8b685167dc8299aa0a28f3817525cb4a8a2140"
 screenshots:
   - annotated/salesforce/flow-builder-assign-crew
   - annotated/salesforce/flow-builder-assign-crew-full
@@ -30,7 +30,7 @@ depends_on:
 
 **Niveau** : 2 Contributeur avancé
 
-**Durée** : ~45 min<!-- observed --> (observé : médiane 45 min, 23 participants, le plus rapide 22 min)<!-- /observed -->
+**Durée** : ~50 min<!-- observed --> (observé : médiane 50 min, 25 participants, le plus rapide 22 min)<!-- /observed -->
 
 **Vous allez** : affronter un vrai conflit de merge sur deux fichiers qui entrent en conflit de façon
 très différente, et résoudre les deux sans perdre le travail de personne.
