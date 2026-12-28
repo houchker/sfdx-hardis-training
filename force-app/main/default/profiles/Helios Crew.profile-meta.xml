@@ -31,11 +31,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>false</editable>
-        <field>Installation__c.Crew_Size__c</field>
-        <readable>false</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>false</editable>
         <field>Installation__c.External_Id__c</field>
         <readable>false</readable>
     </fieldPermissions>
