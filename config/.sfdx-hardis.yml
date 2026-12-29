@@ -249,7 +249,6 @@ customCommands:
         tooltip: Removes the Helios app and its data from an org, once you are done with the course
         command: node scripts/training.mjs teardown
         helpUrl: https://sfdx-hardis-training.cloudity.com/en/level-3-release-manager/
-codingAgentAutoFix: false
 flowDeleteInterviews: false
 flowDeleteMaxAttempts: 3
 flowDeleteRetryDelayMs: 10000
