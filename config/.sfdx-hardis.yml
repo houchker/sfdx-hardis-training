@@ -284,3 +284,4 @@ useSmartDeploymentTests: false
 allowedPromotionSteps:
   - source: uat
     target: preprod
+monitoringRepository: https://github.com/houchker/sfdx-hardis-training-monitoring
